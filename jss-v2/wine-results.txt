@@ -1,0 +1,7 @@
+0 [9, 9, 9]
+1 [9, 9, 9]
+2 [9, 9, 9]
+invalid 3 0 26
+invalid 3 2 26
+3 [None, 9, None]
+Counter({'tokens': 24662, 'schema correct': 67, 'reference correct': 67, 'concentration correct': 67, 'first correct': 51, 'vote correct': 51, 'unanimous correct': 50, 'unanimous reject': 20, 'first reject': 18, 'vote reject': 18, 'vote calls': 12, 'unanimous calls': 12, 'schema calls': 5, 'reference calls': 5, 'concentration calls': 5, 'schema wrong': 5, 'reference wrong': 5, 'concentration wrong': 5, 'first calls': 4, 'first wrong': 3, 'vote wrong': 3, 'unanimous wrong': 2})

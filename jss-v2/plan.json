@@ -1,0 +1,9 @@
+{
+  "inputs": "abce43cda3df0340dbe454f8375ec5bccc2e62b503f9d3a40c2cfac8b2cbb2f5",
+  "script": "c68658180b3c3804640f4b10280482daa404db96b173331aec10a950d8dd1132",
+  "model": "deepseek-flash",
+  "temperature": 0.3,
+  "windows": 4,
+  "attempts": 3,
+  "rule": "first valid >=8/9; concentration max<25; compare first, vote (first tie), unanimous only; invalid withheld; no replacement"
+}

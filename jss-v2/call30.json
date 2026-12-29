@@ -1,0 +1,29 @@
+{
+  "model": "deepseek-flash",
+  "created": 1798563779,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[\"A\",\"B\",\"A\",\"B\",\"C\",\"B\",\"C\",\"B\",\"C\",\"C\",\"C\",\"B\",\"A\",\"A\",\"A\",\"C\",\"B\",\"B\",\"B\",\"A\",\"A\",\"B\",\"A\",\"C\",\"C\",\"A\"]"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2001,
+    "completion_tokens": 53,
+    "total_tokens": 2054,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 1617
+  }
+}
